@@ -1,6 +1,9 @@
-// هيكل البيانات بالكامل
+// رابط مخزن البرس
+const WAREHOUSE_URL = "https://script.google.com/macros/s/AKfycbxprSD_n4amSjM4daVB7EXLy2JVdld_sIlO5iUHj1Y5TAu575Tam_OUXiGJKXBauzH0tw/exec";
+
+// هيكل بيانات معلومات البرس
 const dataTree = {
-  // المستوى الأول: 1- كلاركات كهرباء
+  // 1- كلاركات كهرباء
   forklifts: {
     title: "كلاركات كهرباء",
     icon: "bi-truck",
@@ -19,7 +22,6 @@ const dataTree = {
         icon: "bi-gear-wide-connected",
         documents: [
           { name: "اعطال بالعربى", url: "https://drive.google.com/drive/folders/YOUR_JH_FAULTS_LINK" },
-          { name: "اعطال INFO", url: "https://drive.google.com/drive/folders/YOUR_JH_FAULTS_LINK" },
           { name: "قطع غيار", url: "https://drive.google.com/file/d/1Bc1NP-mD54n5Bd7QQXCGmTDi3W_tWtne/view?usp=sharing" },
           { name: "مانوال", url: "https://drive.google.com/file/d/1UKdmT4KzekL_J6R8TF21CyPWzRM6X1SA/view?usp=sharing" },
           { name: "اعطال كاملة", url: "https://drive.google.com/file/d/1wdj-masIzI1K4W2uNqnx_3YwB4pqvheY/view?usp=sharing" }
@@ -38,7 +40,7 @@ const dataTree = {
     }
   },
 
-  // المستوى الأول: 2- انفرترات
+  // 2- انفرترات
   inverters: {
     title: "انفرترات",
     icon: "bi-lightning-charge-fill",
@@ -48,7 +50,7 @@ const dataTree = {
         icon: "bi-hdd-network",
         documents: [
           { name: "اعطال بالعربى", url: "https://drive.google.com/drive/folders/YOUR_V20_FAULTS_LINK" },
-          { name: "مانوال", url: "https://drive.google.com/file/d/1KYrIiwUuN7ettgo5LBNYTRK4exwCIkH1/view?usp=sharing" },
+          { name: "مانوال", url: "https://drive.google.com/drive/folders/YOUR_V20_MANUAL_LINK" },
           { name: "برمجة سريعة", url: "https://drive.google.com/drive/folders/YOUR_V20_QUICKPROG_LINK" }
         ]
       },
@@ -57,7 +59,7 @@ const dataTree = {
         icon: "bi-hdd-network",
         documents: [
           { name: "اعطال بالعربى", url: "https://drive.google.com/drive/folders/YOUR_MICRO_FAULTS_LINK" },
-          { name: "مانوال", url: "https://drive.google.com/file/d/1uOVBl0-A8WjtKLGyTtn_hqeaQRww38GW/view?usp=sharing" },
+          { name: "مانوال", url: "https://drive.google.com/drive/folders/YOUR_MICRO_MANUAL_LINK" },
           { name: "برمجة سريعة", url: "https://drive.google.com/drive/folders/YOUR_MICRO_QUICKPROG_LINK" }
         ]
       },
@@ -66,7 +68,7 @@ const dataTree = {
         icon: "bi-hdd-network",
         documents: [
           { name: "اعطال بالعربى", url: "https://drive.google.com/drive/folders/YOUR_LSM100_FAULTS_LINK" },
-          { name: "مانوال", url: "https://drive.google.com/file/d/1m54dBlgbUnKW1byDmIULIIkpvereXogz/view?usp=sharing" },
+          { name: "مانوال", url: "https://drive.google.com/drive/folders/YOUR_LSM100_MANUAL_LINK" },
           { name: "برمجة سريعة", url: "https://drive.google.com/drive/folders/YOUR_LSM100_QUICKPROG_LINK" }
         ]
       },
@@ -75,7 +77,7 @@ const dataTree = {
         icon: "bi-hdd-network",
         documents: [
           { name: "اعطال بالعربى", url: "https://drive.google.com/drive/folders/YOUR_IG5A_FAULTS_LINK" },
-          { name: "مانوال", url: "https://drive.google.com/file/d/1_-L1SJHnZJ10HvHMi3BYhrhJWhE7LqDI/view?usp=sharing" },
+          { name: "مانوال", url: "https://drive.google.com/drive/folders/YOUR_IG5A_MANUAL_LINK" },
           { name: "برمجة سريعة", url: "https://drive.google.com/drive/folders/YOUR_IG5A_QUICKPROG_LINK" }
         ]
       },
@@ -91,7 +93,7 @@ const dataTree = {
     }
   },
 
-  // المستوى الأول: 3- روبوت
+  // 3- روبوت
   robot: {
     title: "روبوت",
     icon: "bi-robot",
@@ -100,21 +102,12 @@ const dataTree = {
         title: "1600",
         icon: "bi-motherboard",
         documents: [
-          { name: "كيفية عمل RESTART", url: "https://drive.google.com/file/d/1mVBM9xDMJYkWLqVYuckmrp32c5jLzBuU/view?usp=sharing" },
-          { name: "كيفية عمل B-START", url: "https://drive.google.com/file/d/1wLNA7_Lfm7_Tuh55GwfqJYVymi4Zmink/view?usp=sharing" },
-          { name: "كيفية عمل I-START", url: "https://drive.google.com/file/d/1UPadMIe23u5vhYsWHYxarXzYUsC1JVuv/view?usp=sharing" },
-          { name: "كيفية تحميل SYS_PAR بعد I-START", url: "https://drive.google.com/file/d/1JCQAhjskdjPw4H1jtMcG4pHeZbeaJxiN/view?usp=sharing" },
-          { name: "كيفية عمل P-START", url: "https://drive.google.com/file/d/1uzowIHRm4F1WBHZUc5B_1wEzyy68QeoY/view?usp=sharing" },
-          { name: "  كيفية تحميل IRB_1 بعد P-START", url: "https://drive.google.com/file/d/1gLRHegG7ZeNmh0CypUhQLxU56dh1LdXS/view?usp=sharing" },
-
-          { name: "REVLUOTION COUNTER UPDATE", url: "https://drive.google.com/file/d/12m5CKgynxTeCSt-O9uxsmEWZPnp1AK16/view?usp=sharing" },
-          { name: "FINE CALIBRATION", url: "https://drive.google.com/file/d/1sUibvxdGn_VIVvJSPvYq-OwOSj2ZmttI/view?usp=sharing" },
-          
-          { name: "كيفية عمل CLEAR MEMORY", url: "https://drive.google.com/file/d/1vkw0hBLeMrn9H4RHKSIXhOE_xUpGTILx/view?usp=sharing" },
-          { name: "  ROBOT TO SMB", url: "https://drive.google.com/file/d/1HFIGcFcs6DjFuiuqqOpdV1DxF8ENmGiw/view?usp=sharing" },
-          
-          { name: "BACKUP", url: "https://drive.google.com/file/d/1XZDziqXzWaiFzb552ytkqx2-pRoga80L/view?usp=sharing" },
-          { name: "RESTOR", url: "https://drive.google.com/file/d/1U5L84wWBjIplOZOwhcPCSdIAyDITt6pT/view?usp=sharing" }
+          { name: "كيفية عمل P-START", url: "https://drive.google.com/drive/folders/YOUR_1600_PSTART_LINK" },
+          { name: "كيفية عمل I-START", url: "https://drive.google.com/drive/folders/YOUR_1600_ISTART_LINK" },
+          { name: "كيفية عمل معايرة للاكسات", url: "https://drive.google.com/drive/folders/YOUR_1600_CALIB_LINK" },
+          { name: "كيفية تحميل IRB_1", url: "https://drive.google.com/drive/folders/YOUR_1600_IRB1_LINK" },
+          { name: "كيفية تحميل SYS_PAR بعد I-START", url: "https://drive.google.com/drive/folders/YOUR_1600_SYSPAR_LINK" },
+          { name: "كيفية عمل CLEAR MEMORY", url: "https://drive.google.com/drive/folders/YOUR_1600_CLEARMEM_LINK" }
         ]
       },
       r2400: {
@@ -134,6 +127,7 @@ const dataTree = {
 };
 
 // حالة التطبيق
+let isPressInfoOpen = false;
 let currentCategory = null;
 let currentMachine = null;
 
@@ -143,26 +137,63 @@ const backBtn = document.getElementById("backBtn");
 
 // إعداد مسار التنقل (Breadcrumbs)
 function updateBreadcrumbs() {
-  let html = `<li class="breadcrumb-item"><a href="#" onclick="showRoot(); return false;">الرئيسية</a></li>`;
-  
-  if (currentCategory) {
-    const catTitle = dataTree[currentCategory].title;
-    if (currentMachine) {
-      html += `<li class="breadcrumb-item"><a href="#" onclick="showCategory('${currentCategory}'); return false;">${catTitle}</a></li>`;
-      html += `<li class="breadcrumb-item active" aria-current="page">${dataTree[currentCategory].items[currentMachine].title}</li>`;
+  let html = `<li class="breadcrumb-item"><a href="#" onclick="showHome(); return false;">الرئيسية</a></li>`;
+
+  if (isPressInfoOpen) {
+    if (currentCategory) {
+      html += `<li class="breadcrumb-item"><a href="#" onclick="showPressInfo(); return false;">معلومات البرس</a></li>`;
+      const catTitle = dataTree[currentCategory].title;
+
+      if (currentMachine) {
+        html += `<li class="breadcrumb-item"><a href="#" onclick="showCategory('${currentCategory}'); return false;">${catTitle}</a></li>`;
+        html += `<li class="breadcrumb-item active" aria-current="page">${dataTree[currentCategory].items[currentMachine].title}</li>`;
+      } else {
+        html += `<li class="breadcrumb-item active" aria-current="page">${catTitle}</li>`;
+      }
     } else {
-      html += `<li class="breadcrumb-item active" aria-current="page">${catTitle}</li>`;
+      html += `<li class="breadcrumb-item active" aria-current="page">معلومات البرس</li>`;
     }
     backBtn.classList.remove("d-none");
   } else {
     backBtn.classList.add("d-none");
   }
-  
+
   breadcrumbs.innerHTML = html;
 }
 
-// عرض المستوى الأول: الأقسام الرئيسية الثلاثة فقط
-function showRoot() {
+// المستوى الأول (الصفحة الرئيسية): خانتين فقط (معلومات البرس + مخزن البرس)
+function showHome() {
+  isPressInfoOpen = false;
+  currentCategory = null;
+  currentMachine = null;
+  updateBreadcrumbs();
+
+  container.innerHTML = `
+    <div class="col-12 col-md-6">
+      <div class="nav-box" onclick="showPressInfo()">
+        <i class="bi bi-journal-text icon-wrap"></i>
+        <h2 class="box-title">معلومات البرس</h2>
+      </div>
+    </div>
+
+    <div class="col-12 col-md-6">
+      <a href="${WAREHOUSE_URL}" target="_blank" rel="noopener noreferrer" class="text-decoration-none">
+        <div class="nav-box drive-box">
+          <i class="bi bi-box-seam icon-wrap"></i>
+          <h2 class="box-title">مخزن البرس</h2>
+          <div class="drive-indicator">
+            <span>فتح نظام المخزن</span>
+            <i class="bi bi-box-arrow-up-right"></i>
+          </div>
+        </div>
+      </a>
+    </div>
+  `;
+}
+
+// المستوى الثاني: أقسام معلومات البرس (كلاركات كهرباء - انفرترات - روبوت)
+function showPressInfo() {
+  isPressInfoOpen = true;
   currentCategory = null;
   currentMachine = null;
   updateBreadcrumbs();
@@ -180,8 +211,9 @@ function showRoot() {
   }).join('');
 }
 
-// عرض المستوى الثاني: الماكينات التابعة للقسم فقط
+// المستوى الثالث: الماكينات التابعة للقسم
 function showCategory(categoryKey) {
+  isPressInfoOpen = true;
   currentCategory = categoryKey;
   currentMachine = null;
   updateBreadcrumbs();
@@ -202,8 +234,9 @@ function showCategory(categoryKey) {
   }).join('');
 }
 
-// عرض المستوى الثالث: ملفات Google Drive التابعة للماكينة
+// المستوى الرابع: ملفات Google Drive التابعة للماكينة
 function showDocuments(machineKey) {
+  isPressInfoOpen = true;
   currentMachine = machineKey;
   updateBreadcrumbs();
 
@@ -232,9 +265,11 @@ backBtn.addEventListener("click", () => {
   if (currentMachine) {
     showCategory(currentCategory);
   } else if (currentCategory) {
-    showRoot();
+    showPressInfo();
+  } else if (isPressInfoOpen) {
+    showHome();
   }
 });
 
 // بدء التشغيل
-showRoot();
+showHome();
