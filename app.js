@@ -1,6 +1,6 @@
 // رابط مخزن البرس
 const WAREHOUSE_URL = "https://script.google.com/macros/s/AKfycbxprSD_n4amSjM4daVB7EXLy2JVdld_sIlO5iUHj1Y5TAu575Tam_OUXiGJKXBauzH0tw/exec";
-
+  
 // هيكل بيانات معلومات البرس
 const dataTree = {
   // 1- كلاركات كهرباء
