@@ -11,7 +11,7 @@ const dataTree = {
         title: "كلارك OMG",
         icon: "bi-gear-wide-connected",
         documents: [
-          { 
+           
           { name: "قطع غيار", url: "https://drive.google.com/file/d/1KSCYVQpswROo185bV9PEbSETJiIt16Pg/view?usp=sharing" },
           { name: "اعطال كاملة", url: "https://drive.google.com/file/d/1l1eYnE-R46dSu-VBcT9RVpu-wvQ3TXfB/view?usp=sharing" }
         ]
@@ -20,7 +20,7 @@ const dataTree = {
         title: "كلارك JH",
         icon: "bi-gear-wide-connected",
         documents: [
-          {
+          
           { name: "قطع غيار", url: "https://drive.google.com/file/d/1Bc1NP-mD54n5Bd7QQXCGmTDi3W_tWtne/view?usp=sharing" },
           { name: "مانوال", url: "https://drive.google.com/file/d/1UKdmT4KzekL_J6R8TF21CyPWzRM6X1SA/view?usp=sharing" },
           { name: "اعطال كاملة", url: "https://drive.google.com/file/d/1wdj-masIzI1K4W2uNqnx_3YwB4pqvheY/view?usp=sharing" }
@@ -30,7 +30,7 @@ const dataTree = {
         title: "كلارك STILL",
         icon: "bi-gear-wide-connected",
         documents: [
-          { 
+           
           { name: "قطع غيار", url: "https://drive.google.com/file/d/10GiE9f_YectRu5S5DFmmQg6Xnwep8C4i/view?usp=sharing" },
           { name: "مانوال", url: "https://drive.google.com/file/d/1xGW053o4zl-C5L8sr6--lxahnVeo3JwK/view?usp=sharing" },
           { name: "اعطال كاملة", url: "https://drive.google.com/file/d/1ApKuQhgW13hcFVw_JhjP3HoQRop3qmfu/view?usp=sharing" }
